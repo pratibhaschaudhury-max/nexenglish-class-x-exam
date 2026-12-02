@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101c36">
+<title>NexEnglish | ICSE Class X Literature in English Assessment</title>
+<style>
+:root{
+  --navy:#101c36; --navy2:#1d3157; --blue:#2457a7; --cyan:#20a6b5;
+  --gold:#e7b75b; --ink:#17243b; --muted:#64748b; --line:#dce4ef;
+  --paper:#ffffff; --wash:#f3f6fb; --good:#147d55; --good-bg:#eaf7f0;
+  --bad:#b42336; --bad-bg:#fff0f1; --shadow:0 18px 55px rgba(16,28,54,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#edf3fb 0,#f7f9fc 400px,#f7f9fc 100%);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+button,input{font:inherit}
+[hidden]{display:none!important}
+.site-header{background:var(--navy);color:#fff;padding:18px clamp(18px,4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:3px solid var(--gold)}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}
+.brand-mark{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),#f5d894);color:var(--navy);font-size:17px;font-weight:900;letter-spacing:-1px;box-shadow:0 6px 18px rgba(231,183,91,.22)}
+.brand-name{font-weight:850;letter-spacing:.02em;font-size:15px;line-height:1.15}
+.brand-sub{font-size:11px;color:#b9c8df;margin-top:4px;letter-spacing:.08em;text-transform:uppercase}
+.header-code{text-align:right;font-size:11px;color:#c8d3e5;letter-spacing:.12em;text-transform:uppercase}
+.header-code strong{display:block;color:#fff;font-size:12px;letter-spacing:.04em;margin-top:4px}
+main{width:min(1120px,calc(100% - 32px));margin:34px auto 68px}
+.panel{background:var(--paper);border:1px solid #e1e8f1;border-radius:22px;box-shadow:var(--shadow)}
+.setup-panel{overflow:hidden}
+.hero{padding:clamp(26px,5vw,54px);background:radial-gradient(circle at 88% 8%,rgba(32,166,181,.22),transparent 27%),linear-gradient(125deg,#101c36,#203961);color:#fff;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 11px;border:1px solid rgba(255,255,255,.25);border-radius:999px;color:#f7dca7;font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(29px,4.5vw,46px);line-height:1.12;letter-spacing:-.025em;max-width:760px;margin:18px 0 12px}
+.hero p{color:#d8e2f1;max-width:720px;margin:0;font-size:15px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:18px clamp(18px,4vw,36px);background:#f5f8fc;border-bottom:1px solid var(--line)}
+.fact{padding:10px 14px;border-left:3px solid var(--gold)}
+.fact small{display:block;color:var(--muted);font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+.fact strong{display:block;font-size:17px;color:var(--navy);margin-top:3px}
+.form-wrap{padding:clamp(22px,4vw,38px)}
+.section-title{font-size:18px;font-weight:850;margin:0 0 5px;color:var(--navy)}
+.section-help{font-size:13px;color:var(--muted);margin:0 0 22px}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:12px;font-weight:800;color:#35445d;letter-spacing:.03em}
+.field input{width:100%;border:1px solid #cfd9e7;border-radius:11px;padding:12px 13px;background:#fff;color:var(--ink);outline:none;transition:border .15s,box-shadow .15s}
+.field input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(36,87,167,.12)}
+.field input[readonly]{background:#f4f6fa;color:#475569}
+.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:24px}
+.primary-btn,.secondary-btn{border:0;border-radius:12px;padding:13px 20px;font-weight:850;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.primary-btn{background:var(--gold);color:var(--navy);box-shadow:0 7px 16px rgba(231,183,91,.26)}
+.primary-btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(231,183,91,.32)}
+.secondary-btn{background:var(--navy);color:#fff}
+.secondary-btn:hover{background:var(--navy2)}
+.notice{font-size:12px;color:var(--muted);max-width:600px}
+.note-strip{margin:0 clamp(22px,4vw,38px) 28px;padding:13px 16px;border-radius:12px;background:#f8fafc;border:1px solid var(--line);font-size:12px;color:#526178}
+.note-strip strong{color:var(--navy)}
+.exam-bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 18px;background:rgba(16,28,54,.96);backdrop-filter:blur(10px);color:white;border-radius:17px;margin-bottom:18px;box-shadow:0 10px 24px rgba(16,28,54,.18)}
+.exam-title{font-size:13px;font-weight:850;letter-spacing:.02em}
+.exam-meta{font-size:11px;color:#c0cee1;margin-top:2px}
+.timer-wrap{text-align:right;flex-shrink:0}
+.timer-label{display:block;color:#c0cee1;font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+#timer{font-variant-numeric:tabular-nums;font-size:23px;font-weight:900;letter-spacing:.04em;color:#f7dca7;line-height:1.1}
+#timer.urgent{color:#ff9a9a}
+.progress-wrap{padding:15px 18px;background:#fff;border:1px solid var(--line);border-radius:15px;margin-bottom:17px;display:flex;align-items:center;gap:14px}
+.progress-track{flex:1;height:8px;background:#e8edf4;border-radius:20px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));border-radius:20px;transition:width .2s}
+.progress-label{font-size:12px;color:var(--muted);white-space:nowrap;font-weight:750}
+.question-list{display:grid;gap:13px}
+.question-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 21px;box-shadow:0 4px 15px rgba(16,28,54,.035);scroll-margin-top:110px}
+.q-top{display:flex;align-items:flex-start;gap:12px}
+.q-num{flex:0 0 31px;height:31px;border-radius:9px;background:#eaf0f9;color:var(--blue);display:grid;place-items:center;font-size:13px;font-weight:900}
+.q-stem{font-size:14px;font-weight:700;line-height:1.65;color:#1e2c44;margin:2px 0 15px;white-space:normal}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.option{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid #e0e7f0;border-radius:11px;background:#fbfcfe;cursor:pointer;font-size:13px;color:#344258;transition:border .12s,background .12s}
+.option:hover{border-color:#9cb1d1;background:#f6f9fd}
+.option input{accent-color:var(--blue);margin-top:3px;flex:0 0 auto}
+.opt-letter{font-size:11px;font-weight:900;color:var(--blue);min-width:14px}
+.option.selected{border-color:var(--blue);background:#edf4ff;box-shadow:inset 0 0 0 1px rgba(36,87,167,.15)}
+.option.correct-answer{border-color:#57ad86;background:var(--good-bg)}
+.option.wrong-selected{border-color:#e08b96;background:var(--bad-bg)}
+.answer-feedback{margin-top:12px;padding:12px 14px;border-radius:11px;font-size:12px;display:grid;gap:5px}
+.answer-feedback.good{background:var(--good-bg);color:#145b40;border:1px solid #c4e8d4}
+.answer-feedback.bad{background:var(--bad-bg);color:#8b1e2d;border:1px solid #f1c9cf}
+.answer-feedback.neutral{background:#f1f5f9;color:#475569;border:1px solid #dce4ed}
+.submit-panel{margin-top:19px;padding:18px;background:#fff;border:1px solid var(--line);border-radius:16px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.submit-copy strong{display:block;color:var(--navy);font-size:14px}
+.submit-copy span{font-size:12px;color:var(--muted)}
+.validation-message{margin-top:10px;font-size:12px;color:var(--bad);font-weight:750}
+.result-hero{padding:28px;background:linear-gradient(125deg,#101c36,#203961);border-radius:20px;color:#fff;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.result-eyebrow{font-size:10px;color:#f7dca7;letter-spacing:.15em;text-transform:uppercase;font-weight:900}
+.result-hero h2{font:600 clamp(26px,4vw,38px)/1.12 Georgia,"Times New Roman",serif;margin:9px 0 7px}
+.result-hero p{color:#cbd8e9;font-size:13px;margin:0}
+.score-box{min-width:150px;text-align:center;border:1px solid rgba(255,255,255,.24);border-radius:16px;padding:15px 18px;background:rgba(255,255,255,.07)}
+.score-number{font-size:40px;font-weight:950;line-height:1.1;color:#f7dca7;font-variant-numeric:tabular-nums}
+.score-label{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#d1dcec;font-weight:800;margin-top:5px}
+.result-candidate{padding:17px 20px;background:#fff;border:1px solid var(--line);border-radius:15px;margin:14px 0;display:flex;flex-wrap:wrap;gap:8px 25px;font-size:12px}
+.result-candidate span{color:var(--muted)}.result-candidate strong{color:var(--navy)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin:14px 0}
+.metric{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.metric small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.1em;font-weight:850}
+.metric strong{display:block;color:var(--navy);font-size:21px;margin-top:5px;font-variant-numeric:tabular-nums}
+.grade-note{padding:12px 15px;background:#f4f7fb;border:1px solid var(--line);border-radius:12px;font-size:11px;color:#54637a;margin:12px 0 22px}
+.review-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:27px 0 13px}
+.review-heading h3{margin:0;color:var(--navy);font-size:20px}
+.review-heading p{font-size:12px;color:var(--muted);margin:3px 0 0}
+.review-card{border-left:4px solid #cbd5e1}
+.review-card.is-correct{border-left-color:#36a276}
+.review-card.is-wrong{border-left-color:#d45b68}
+.review-card.is-unanswered{border-left-color:#94a3b8}
+.review-status{display:inline-flex;border-radius:999px;padding:4px 9px;font-size:10px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+.review-status.correct{background:var(--good-bg);color:var(--good)}
+.review-status.wrong{background:var(--bad-bg);color:var(--bad)}
+.review-status.unanswered{background:#edf1f5;color:#5f6d80}
+.footer{font-size:11px;color:#8491a4;text-align:center;padding:24px 10px}
+@media(max-width:700px){main{width:min(100% - 20px,1120px);margin:16px auto 40px}.site-header{padding:14px 16px}.header-code{font-size:9px}.header-code strong{font-size:10px}.brand-name{font-size:13px}.brand-sub{font-size:9px}.facts{gap:5px;padding:13px}.fact{padding:7px 8px}.fact strong{font-size:14px}.fact small{font-size:9px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.options{grid-template-columns:1fr}.question-card{padding:16px}.q-stem{font-size:13px}.option{font-size:12px}.exam-bar{padding:12px;border-radius:13px}.exam-title{font-size:11px}#timer{font-size:20px}.progress-wrap{padding:12px}.result-hero{align-items:flex-start;flex-direction:column}.score-box{width:100%;display:flex;align-items:center;justify-content:center;gap:12px}.score-number{font-size:32px}.score-label{margin:0}.metrics{grid-template-columns:repeat(2,1fr)}.submit-panel{align-items:flex-start;flex-direction:column;width:100%}.submit-panel button{width:100%}}
+@media print{
+  body{background:#fff!important;color:#111}
+  .site-header{background:#fff!important;color:#111;border-bottom:2px solid #222;padding:10px 0}
+  .brand-mark{border:1px solid #222;background:#fff;color:#111;box-shadow:none}
+  .brand-sub,.header-code,.footer{color:#555!important}
+  main{width:100%;margin:0}
+  #setup-screen,#exam-screen,.no-print{display:none!important}
+  #result-screen{display:block!important}
+  .panel,.question-card,.result-candidate,.metric{box-shadow:none;break-inside:avoid}
+  .result-hero{background:#fff!important;color:#111;border:2px solid #222}
+  .result-hero p,.result-eyebrow,.score-label{color:#333!important}
+  .score-number{color:#111!important}
+  .score-box{border:1px solid #333;background:#fff}
+  .review-card{break-inside:avoid-page}
+  .question-card{padding:12px;margin-bottom:8px}
+  .options{grid-template-columns:1fr 1fr}
+  .option{background:#fff!important}
+  .answer-feedback{background:#fff!important;color:#111!important;border:1px solid #aaa!important}
+  .review-status{border:1px solid #777;background:#fff!important;color:#111!important}
+  a{color:#111}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">NE</div>
+    <div><div class="brand-name">NexEnglish ESL Academy</div><div class="brand-sub">English Language &amp; Literature Assessment</div></div>
+  </div>
+  <div class="header-code">Assessment code<strong>NEX-ICSE10-LIT-100M-40M</strong></div>
+</header>
+<main>
+  <section id="setup-screen" class="panel setup-panel">
+    <div class="hero">
+      <div class="eyebrow">ICSE · Class X · 2026–27</div>
+      <h1>Literature in English<br>Comprehensive Mastery Assessment</h1>
+      <p>A 100-mark multiple-choice assessment designed to evaluate textual understanding, interpretation, literary appreciation and analytical reading.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><small>Duration</small><strong>40 Minutes</strong></div>
+      <div class="fact"><small>Maximum marks</small><strong>100</strong></div>
+      <div class="fact"><small>Question format</small><strong>100 × 1 mark</strong></div>
+    </div>
+    <div class="form-wrap">
+      <h2 class="section-title">Candidate Information</h2>
+      <p class="section-help">Complete your details before starting. The countdown begins only after you select “Begin Assessment”.</p>
+      <form id="candidate-form" autocomplete="on">
+        <div class="form-grid">
+          <div class="field"><label for="student-name">Full Name *</label><input id="student-name" name="studentName" type="text" maxlength="100" placeholder="Enter your full name" required></div>
+          <div class="field"><label for="roll-number">Roll Number *</label><input id="roll-number" name="rollNumber" type="text" maxlength="30" placeholder="Enter your roll number" required></div>
+          <div class="field"><label for="class-name">Class</label><input id="class-name" type="text" value="Class X" readonly></div>
+          <div class="field"><label for="section">Section *</label><input id="section" name="section" type="text" maxlength="20" placeholder="Enter section" required></div>
+          <div class="field full"><label for="school">School / Institution *</label><input id="school" name="school" type="text" maxlength="120" placeholder="Enter school or institution name" required></div>
+          <div class="field full"><label for="email">Email Address (Optional)</label><input id="email" name="email" type="email" maxlength="120" placeholder="name@example.com"></div>
+        </div>
+        <div class="actions">
+          <button class="primary-btn" type="submit">Begin Assessment <span aria-hidden="true">→</span></button>
+          <span class="notice">All 100 questions are compulsory. Each correct response earns 1 mark. There is no negative marking.</span>
+        </div>
+      </form>
+    </div>
+    <div class="note-strip"><strong>Exam instructions:</strong> Select one option for every question. Submit only after answering all questions. When the 40-minute timer reaches zero, the paper is submitted automatically; unanswered questions receive zero marks.</div>
+  </section>
+
+  <section id="exam-screen" hidden>
+    <div class="exam-bar">
+      <div><div class="exam-title">NexEnglish · Literature in English</div><div class="exam-meta" id="candidate-short"></div></div>
+      <div class="timer-wrap"><span class="timer-label">Time remaining</span><div id="timer" role="timer" aria-live="off">40:00</div></div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-label" id="progress-label">0 / 100 answered</div>
+      <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+      <div class="progress-label">100 marks</div>
+    </div>
+    <div id="question-list" class="question-list"></div>
+    <div class="submit-panel">
+      <div class="submit-copy"><strong>Ready to submit your paper?</strong><span>All questions are compulsory. Unanswered questions will be counted as zero when time expires.</span><div id="validation-message" class="validation-message" aria-live="polite"></div></div>
+      <button type="button" id="submit-button" class="primary-btn">Submit Assessment</button>
+    </div>
+  </section>
+
+  <section id="result-screen" hidden>
+    <div class="result-hero">
+      <div><div class="result-eyebrow">Assessment completed</div><h2 id="result-title">Your performance report</h2><p id="result-subtitle"></p></div>
+      <div class="score-box"><div class="score-number" id="score-number">0/100</div><div class="score-label" id="grade-label">Grade —</div></div>
+    </div>
+    <div id="candidate-summary" class="result-candidate"></div>
+    <div class="metrics">
+      <div class="metric"><small>Percentage</small><strong id="percentage">0%</strong></div>
+      <div class="metric"><small>Correct</small><strong id="correct-count">0</strong></div>
+      <div class="metric"><small>Incorrect</small><strong id="incorrect-count">0</strong></div>
+      <div class="metric"><small>Unanswered</small><strong id="unanswered-count">0</strong></div>
+    </div>
+    <div id="grade-note" class="grade-note"></div>
+    <div class="review-heading"><div><h3>Complete Answer &amp; Evaluation Sheet</h3><p>Every question is shown with the candidate’s response and the correct answer.</p></div><button class="secondary-btn no-print" type="button" onclick="window.print()">Print / Save Report</button></div>
+    <div id="review-list" class="question-list"></div>
+    <div class="actions no-print" style="margin-top:24px"><button type="button" class="secondary-btn" onclick="window.print()">Print / Save as PDF</button><button type="button" class="primary-btn" onclick="location.reload()">Start New Attempt</button></div>
+  </section>
+  <div class="footer">NexEnglish ESL Academy · ICSE Class X · Assessment Code NEX-ICSE10-LIT-100M-40M<br>Local assessment file · Responses are evaluated in this browser and are not transmitted to a server.</div>
+</main>
+<script>
+'use strict';
+const QUESTIONS = [{"sourceNumber":1,"stem":"In Act III, Scene 1, when Artemidorus urges Caesar to read his scroll first because it touches him nearest, Caesar replies, \"What touches us ourself shall be last served.\" What does this remark reveal about Caesar?","options":["He suspects Artemidorus of plotting against his life.","He places public duty ahead of personal caution to his own fatal cost.","He cannot read the handwriting on Artemidorus's scroll.","He wishes to insult Artemidorus in front of the Senate."],"correct":1,"correctLetter":"B"},{"sourceNumber":2,"stem":"Why does Cassius panic in Act III, Scene 1 when Popilius Lena whispers, \"I wish your enterprise today may thrive\"?","options":["He believes Popilius knows about the conspiracy and fears exposure.","He realizes Mark Antony has already armed the Roman guard.","He thinks Popilius is demanding a share of Caesar's wealth.","He notices Brutus hesitating to draw his dagger."],"correct":0,"correctLetter":"A"},{"sourceNumber":3,"stem":"When Caesar rejects Metellus Cimber's plea by comparing himself to \"the northern star\", he wants the senators to see him as __________.","options":["ready to retire from public office","forgiving toward exiled citizens","unshakable and superior to ordinary human weakness","willing to share absolute authority with the Senate"],"correct":2,"correctLetter":"C"},{"sourceNumber":4,"stem":"Immediately after Caesar is stabbed in Act III, Scene 1, Brutus reassures the frightened old senator Publius by telling him that __________.","options":["Caesar had ordered Publius's arrest earlier that morning","no harm is intended toward Publius or any other Roman","Mark Antony will soon take over the Senate","the conspirators plan to leave Rome before nightfall"],"correct":1,"correctLetter":"B"},{"sourceNumber":5,"stem":"Why does Brutus urge the conspirators to bathe their hands and swords in Caesar's blood in Act III, Scene 1?","options":["To frighten Mark Antony into hiding inside his house","To present the assassination as a sacred ritual of liberty rather than murder","To obey an ancient religious prophecy spoken by Calpurnia","To prove to the Senate that Casca struck the first blow"],"correct":1,"correctLetter":"B"},{"sourceNumber":6,"stem":"What does Mark Antony's decision to send his servant to the Capitol before arriving in person in Act III, Scene 1 show about him?","options":["He is cowardly and plans to flee Rome immediately.","He has already joined Octavius's army outside the city.","He is politically cautious and tests the conspirators' intentions first.","He refuses to look at Caesar's dead body."],"correct":2,"correctLetter":"C"},{"sourceNumber":7,"stem":"Select the option that shows the correct relationship between Statement I and Statement II based on Act III, Scene 1: Statement I: Antony shakes the blood-stained hands of every conspirator at the Capitol. Statement II: Antony sincerely agrees with Brutus that Caesar had become a dangerous tyrant.","options":["Both Statement I and Statement II are true.","Both Statement I and Statement II are false.","Statement I is false, but Statement II is true.","Statement I is true, but Statement II is false."],"correct":3,"correctLetter":"D"},{"sourceNumber":8,"stem":"In his soliloquy over Caesar's corpse in Act III, Scene 1, Antony prophesies \"domestic fury and fierce civil strife\" and \"Caesar's spirit, ranging for revenge.\" Antony's mood here can best be described as __________.","options":["calm and forgiving","fiercely vengeful","confused and hesitant","lighthearted and optimistic"],"correct":1,"correctLetter":"B"},{"sourceNumber":9,"stem":"Why does Brutus deliver his funeral speech in prose rather than verse in Act III, Scene 2?","options":["To appeal to the crowd's cool reason and civic logic rather than emotion","Because he had forgotten his prepared lines in the commotion","Because Mark Antony had forbidden him from speaking in poetry","To imitate the rough speech of common soldiers"],"correct":0,"correctLetter":"A"},{"sourceNumber":10,"stem":"When the citizens shout \"Let him be Caesar!\" after Brutus's speech in Act III, Scene 2, their cry highlights __________.","options":["their deep grasp of Roman republican freedom","their hatred for Mark Antony's military career","the irony of wanting a new ruler right after Caesar was killed to stop tyranny","their secret plan to arrest Brutus at the Forum"],"correct":2,"correctLetter":"C"},{"sourceNumber":11,"stem":"Which of the following arguments does Mark Antony NOT use in Act III, Scene 2 to refute Brutus's claim that Caesar was ambitious?","options":["Caesar brought captives to Rome whose ransoms filled the public treasury.","Caesar wept openly whenever the poor suffered.","Caesar refused a kingly crown three times at the Lupercal festival.","Caesar pardoned all conspirators who owed debts to the Roman state."],"correct":3,"correctLetter":"D"},{"sourceNumber":12,"stem":"Why does Antony pause mid-speech in Act III, Scene 2, saying \"My heart is in the coffin there with Caesar, / And I must pause till it come back to me\"?","options":["He has forgotten the contents of Caesar's will.","He uses visible grief to stir sympathy and curiosity among the citizens.","He sees Brutus returning with armed soldiers to stop him.","He intends to end his speech quietly and leave the Forum."],"correct":1,"correctLetter":"B"},{"sourceNumber":13,"stem":"In Act III, Scene 2, Antony points to individual rents in Caesar's mantle—linking them to Cassius, Casca, and Brutus—in order to __________.","options":["praise the military skill of the conspirators","prove that Caesar died peacefully","turn an abstract political killing into a shocking, personal betrayal","show the citizens how expensive Caesar's cloak was"],"correct":2,"correctLetter":"C"},{"sourceNumber":14,"stem":"In Act III, Scene 3, when Cinna explains that he is Cinna the poet and not Cinna the conspirator, the Roman mob shouts \"Tear him for his bad verses!\" What does this moment expose?","options":["The mob's blind, irrational fury once unleashed by Antony's oratory","Cinna's secret role in forging Caesar's will","A Roman law punishing poor poetry with death","Brutus's command to silence writers loyal to Caesar"],"correct":0,"correctLetter":"A"},{"sourceNumber":15,"stem":"Choose the option that lists the sequence of events from Act III in the correct chronological order: (1) Enraged citizens seize firebrands to burn the conspirators' houses. (2) Octavius's arrival in Rome is reported to Antony by a servant. (3) Antony reads Caesar's will, revealing a gift of seventy-five drachmas for each citizen. (4) Cinna the poet is questioned and attacked by the mob in the street.","options":["2, 3, 1, 4","3, 1, 2, 4","1, 3, 4, 2","3, 2, 1, 4"],"correct":1,"correctLetter":"B"},{"sourceNumber":16,"stem":"In Act IV, Scene 1, Antony, Octavius, and Lepidus calmly mark names of political rivals—including their own relatives—for execution. What does this scene primarily show about the Second Triumvirate?","options":["Their selfless dedication to restoring free elections","Their deep respect for the old Roman Senate","Their cold, ruthless willingness to sacrifice even family ties for power","Their fear of marching outside Italy"],"correct":2,"correctLetter":"C"},{"sourceNumber":17,"stem":"Why does Antony send Lepidus to fetch Caesar's will in Act IV, Scene 1?","options":["To find ways to cut down the money Caesar left to the Roman public","To carve Caesar's exact words onto a marble monument","To distribute double the promised drachmas to the soldiers","To return Caesar's private gardens to Calpurnia"],"correct":0,"correctLetter":"A"},{"sourceNumber":18,"stem":"How does Octavius's assessment of Lepidus in Act IV, Scene 1 differ from Antony's contemptuous dismissal?","options":["Octavius considers Lepidus a dangerous traitor who should be exiled.","Octavius defends Lepidus as a \"tried and valiant soldier.\"","Octavius believes Lepidus should replace Antony as supreme commander.","Octavius refuses to speak with Lepidus until the war is over."],"correct":1,"correctLetter":"B"},{"sourceNumber":19,"stem":"In Act IV, Scene 2, Brutus compares cooling friends to \"horses hot at hand\" that \"sink in the trial.\" What does he mean?","options":["Loyal soldiers prefer cavalry charges over foot marches.","Insincere friends display eagerness at first, but fail when genuinely tested.","Horses bought in Sardis are weaker than Roman horses.","Cassius has taken the finest horses from Brutus's camp."],"correct":1,"correctLetter":"B"},{"sourceNumber":20,"stem":"Why does Brutus insist that he and Cassius step inside his tent before continuing their argument in Act IV, Scene 2?","options":["He wants to hide their bitter division so the soldiers do not lose morale.","He plans to arrest Cassius privately without witnesses.","A heavy storm makes it impossible to hear outside.","He wishes to introduce Cassius to the newly arrived Messala."],"correct":0,"correctLetter":"A"},{"sourceNumber":21,"stem":"What sparks Cassius's anger at the start of the quarrel inside the tent in Act IV, Scene 3?","options":["Brutus refused to share Caesar's will with him.","Brutus accused him of planning to surrender to Octavius.","Brutus ignored his letters and publicly disgraced Lucius Pella for taking bribes.","Brutus ordered the execution of Cassius's servant Pindarus."],"correct":2,"correctLetter":"C"},{"sourceNumber":22,"stem":"When Cassius says, \"I am a soldier, I, / Older in practice, abler than yourself / To make conditions,\" his tone toward Brutus is __________.","options":["humble and apologetic","wounded yet boastful","cheerful and playful","indifferent and detached"],"correct":1,"correctLetter":"B"},{"sourceNumber":23,"stem":"Why does Cassius bare his breast and offer his dagger to Brutus during their quarrel in Act IV, Scene 3?","options":["To challenge Brutus to a fair duel for leadership of the army","To show he feels Brutus hates him and values his friendship above life itself","To prove that his armour is stronger than Brutus's blade","To remind Brutus of the exact wound he gave Caesar"],"correct":1,"correctLetter":"B"},{"sourceNumber":24,"stem":"How and why did Brutus's wife Portia die, as revealed in Act IV, Scene 3?","options":["She drowned in the Tiber while fleeing Mark Antony's soldiers.","She fell ill with fever after receiving false news of Brutus's death.","Distraught over Brutus's absence and the growing strength of their enemies, she swallowed fire.","She was executed by the Second Triumvirate on Cicero's orders."],"correct":2,"correctLetter":"C"},{"sourceNumber":25,"stem":"When Messala informs Brutus of Portia's death in Act IV, Scene 3, which of the following words best describe Brutus's public response? (1) Stoic (2) composed (3) hysterical","options":["1 and 2","2 and 3","1 and 3","1, 2 and 3"],"correct":0,"correctLetter":"A"},{"sourceNumber":26,"stem":"On what practical ground does Cassius oppose Brutus's plan to march to Philippi in Act IV, Scene 3?","options":["His troops lack winter clothing for the mountain roads.","Waiting in camp will tire out the enemy's soldiers and waste their supplies while his own men stay fresh.","He wants to wait for reinforcements arriving from Athens by sea.","He has received a warning from the soothsayer not to cross the river."],"correct":1,"correctLetter":"B"},{"sourceNumber":27,"stem":"When Brutus gently takes the musical instrument from the sleeping boy Lucius in Act IV, Scene 3 so as not to wake him, the gesture reveals Brutus's __________.","options":["irritation at Lucius's poor playing","fear that music will attract enemy scouts","quiet tenderness and care despite overwhelming grief and strain","suspicion that Lucius is spying for Cassius"],"correct":2,"correctLetter":"C"},{"sourceNumber":28,"stem":"What is the dramatic significance of Caesar's Ghost appearing to Brutus in Act IV, Scene 3 and calling himself \"Thy evil spirit, Brutus\"?","options":["It proves Cassius hired actors to frighten Brutus into retreating.","It signals that Brutus is about to surrender peacefully to Antony.","It externalizes Brutus's inner guilt and foreshadows his defeat at Philippi.","It shows that Caesar's ghost wants Brutus to kill Lepidus."],"correct":2,"correctLetter":"C"},{"sourceNumber":29,"stem":"In Act V, Scene 1, when Antony tells Octavius to lead his forces on the left side of the field, Octavius replies, \"I do not cross you; but I will do so.\" What does this exchange reveal?","options":["Octavius is confused about the layout of the battlefield at Philippi.","Octavius is asserting his own authority and quietly challenging Antony's dominance.","Octavius wants to avoid fighting Brutus's wing at all costs.","Antony and Octavius have secretly agreed to switch armies."],"correct":1,"correctLetter":"B"},{"sourceNumber":30,"stem":"Why does Cassius tell Messala in Act V, Scene 1 that \"This is my birthday\" just before the battle begins?","options":["He expects his troops to celebrate with a feast after victory.","He feels a solemn sense of irony that his life may end on the very day it began.","He wants Messala to deliver birthday gifts to Brutus's tent.","He believes birthdays bring guaranteed good luck in Roman warfare."],"correct":1,"correctLetter":"B"},{"sourceNumber":31,"stem":"Select the option that shows the correct relationship between Statement I and Statement II from Act V, Scene 1: Statement I: Cassius once followed Epicurus and dismissed omens and superstitions. Statement II: Seeing two mighty eagles replaced by ravens, crows, and kites makes Cassius fear defeat at Philippi.","options":["Statement I is false, and Statement II is true.","Both statements are false.","Statement II marks a shift away from Cassius's earlier belief in Statement I.","Statement I is the direct cause of Cassius's optimism in Statement II."],"correct":2,"correctLetter":"C"},{"sourceNumber":32,"stem":"In Act V, Scene 1, Brutus initially calls suicide \"cowardly and vile\", yet immediately declares that he will never \"go bound to Rome.\" This contradiction shows that __________.","options":["Brutus's pride and Roman honour outweigh his abstract philosophical rule against suicide","Brutus plans to disguise himself as a common soldier if they lose","Brutus intends to ask Antony for a fair public trial in Rome","Brutus secretly agrees with every point of Epicurean philosophy"],"correct":0,"correctLetter":"A"},{"sourceNumber":33,"stem":"Why does Brutus send Messala riding swiftly with written orders in Act V, Scene 2?","options":["To warn Cassius that Octavius has captured their camp","To order an immediate attack because he notices hesitation in Octavius's wing","To recall Titinius from the front lines before dusk","To announce a ceasefire for peace talks with Antony"],"correct":1,"correctLetter":"B"},{"sourceNumber":34,"stem":"In Act V, Scene 3, what actually happens to Titinius when Pindarus reports from the hill that Titinius has been captured by enemy horsemen?","options":["Titinius is immediately killed by Antony's guards.","Titinius surrenders and joins Octavius's camp.","Titinius is joyfully welcomed and crowned with a victory wreath by Brutus's victorious soldiers.","Titinius loses his horse and hides in the woods until nightfall."],"correct":2,"correctLetter":"C"},{"sourceNumber":35,"stem":"When Cassius dies by the very sword \"that ran through Caesar's bowels\" in Act V, Scene 3, his final exclamation—\"Caesar, thou art revenged\"—emphasizes the theme of __________.","options":["military cowardice","poetic justice and the inescapable power of Caesar's spirit","betrayal by Roman slaves","the uselessness of friendship in politics"],"correct":1,"correctLetter":"B"},{"sourceNumber":36,"stem":"Why does Brutus order that Cassius's body be sent to Thasos for burial rather than held in camp in Act V, Scene 3?","options":["Thasos was Cassius's birthplace.","A public funeral in camp would dishearten his troops before the second battle.","Antony had demanded Cassius's armour as a trophy.","There was no timber left near Philippi to build a pyre."],"correct":1,"correctLetter":"B"},{"sourceNumber":37,"stem":"In Act V, Scene 4, Lucilius pretends to be Brutus when enemy soldiers surround him. What does Lucilius's action prove?","options":["Lucilius wants to claim the glory of Brutus's name for himself.","Brutus has already fled to Athens in disguise.","Brutus inspires fierce, selfless loyalty in those who serve under him.","Lucilius hopes Antony will mistake him for Cassius and release him."],"correct":2,"correctLetter":"C"},{"sourceNumber":38,"stem":"When Antony discovers that the captured prisoner is Lucilius and not Brutus in Act V, Scene 4, he orders his soldiers to \"Give him all kindness.\" What quality of Antony does this reveal?","options":["Magnanimity and shrewd appreciation for loyal men","Indifference toward winning the Battle of Philippi","Fear that Lucilius's relatives will riot in Rome","Regret for ever opposing the conspirators"],"correct":0,"correctLetter":"A"},{"sourceNumber":39,"stem":"Choose the option that lists the sequence of events in Act V, Scene 5 in the correct order: (1) Strato agrees to hold the sword while Brutus runs upon it. (2) Brutus whispers first to Clitus and Dardanius, both of whom refuse to kill him. (3) Antony honours Brutus as \"the noblest Roman of them all.\" (4) Brutus tells Volumnius that Caesar's ghost appeared to him again the previous night.","options":["4, 2, 1, 3","2, 4, 1, 3","1, 2, 4, 3","2, 1, 4, 3"],"correct":1,"correctLetter":"B"},{"sourceNumber":40,"stem":"Why does Antony declare at the end of Act V, Scene 5 that Brutus alone was \"the noblest Roman of them all\"?","options":["Brutus was the wealthiest senator in the conspiracy.","Brutus was the only conspirator who refused to strike Caesar.","Unlike the others who acted out of envy, Brutus acted sincerely for what he believed was the common good.","Brutus had left his private estates to Octavius and Antony."],"correct":2,"correctLetter":"C"},{"sourceNumber":41,"stem":"When the narrator enters the photographer's inner studio, he feels as though he has committed \"an unwarrantable intrusion\" because the photographer __________.","options":["is busy eating lunch behind a curtain","wears the solemn, detached air of a scientist absorbed in a fragile experiment","shouts at him for arriving without an appointment","is painting a large portrait of a famous general"],"correct":1,"correctLetter":"B"},{"sourceNumber":42,"stem":"Select the option that shows the correct relationship between Statement I and Statement II in With the Photographer: Statement I: The photographer repeatedly criticizes the narrator's ears, eyes, mouth, and head. Statement II: The narrator feels increasingly dignified and confident about his natural appearance during the sitting.","options":["Statement I is true, and Statement II is false.","Statement I is false, and Statement II is true.","Both Statement I and Statement II are true.","Both Statement I and Statement II are false."],"correct":0,"correctLetter":"A"},{"sourceNumber":43,"stem":"Under what circumstances does the photographer finally take the narrator's photograph?","options":["Right after the narrator finishes reading Ladies Companion for 1912","When the narrator smiles brightly after adjusting his collar","Just as the narrator rises from his seat in indignation to leave","After the narrator pays extra money for a special lighting lens"],"correct":2,"correctLetter":"C"},{"sourceNumber":44,"stem":"When the narrator returns the following Saturday to inspect the proof, which facial feature has the photographer NOT yet altered, though he offers to remove it completely?","options":["The eyes","The eyebrows","The mouth","The ears"],"correct":3,"correctLetter":"D"},{"sourceNumber":45,"stem":"Why does the narrator dismiss the heavily retouched picture as \"a worthless bauble\" at the end of the story?","options":["The paper is torn and smudged with chemicals.","It strips away his real identity and leaves nothing recognizable for his friends to remember him by.","The photographer charged him twice the agreed price.","It makes him look twenty years older than he actually is."],"correct":1,"correctLetter":"B"},{"sourceNumber":46,"stem":"What broader social flaw does Stephen Leacock gently satirize in With the Photographer?","options":["The high cost of studio equipment in small towns","The absurdity of altering natural human individuality to fit artificial standards of beauty","The refusal of older people to keep up with modern magazines","The carelessness of scientists working in dark laboratories"],"correct":1,"correctLetter":"B"},{"sourceNumber":47,"stem":"Which of the following features made the elevator in Martin's new apartment building especially frightening to him? (1) Its dim lighting and dirty walls (2) Its cramped space that barely held three people (3) Its door that slammed shut loudly","options":["1 and 2","2 and 3","1 and 3","1, 2 and 3"],"correct":3,"correctLetter":"D"},{"sourceNumber":48,"stem":"Why does taking the stairs fail to give Martin lasting comfort when he tries to avoid the elevator?","options":["The stairs are locked after six o'clock every evening.","The stairwell is dark, windowless, echoing, and leaves him gasping by the seventeenth floor.","His father waits at the bottom of the stairs with a stopwatch.","The fat lady always blocks the stairwell on the third floor."],"correct":1,"correctLetter":"B"},{"sourceNumber":49,"stem":"When Martin's father scolds him for being \"skinny and weak and bad at sports\" and asks \"Why don't you grow up?\", the father's attitude toward Martin can best be described as __________.","options":["patient and protective","dismissive and unsympathetic","terrified and superstitious","playful and encouraging"],"correct":1,"correctLetter":"B"},{"sourceNumber":50,"stem":"What unsettles Martin most about the large woman in the old green coat during their first ride together?","options":["She carries a heavy iron rod and threatens him loudly.","She stands close in the tiny space and stares silently at him without turning away.","She presses every floor button so the elevator stops repeatedly.","She tells Martin that the elevator cables are about to snap."],"correct":1,"correctLetter":"B"},{"sourceNumber":51,"stem":"Choose the option that lists the sequence of events from The Elevator in the correct order: (1) Terrified by the fat lady waiting inside, Martin runs down the stairs and breaks his leg. (2) Martin and his father move into an apartment on the seventeenth floor. (3) Left alone in the elevator on his return from the hospital, Martin hears the fat lady say, \"Hello, Martin.\" (4) A large woman in a green coat rides the elevator with Martin and stares at him silently.","options":["2, 4, 1, 3","4, 2, 1, 3","2, 1, 4, 3","1, 2, 4, 3"],"correct":0,"correctLetter":"A"},{"sourceNumber":52,"stem":"How does the final scene—where the fat lady smiles, presses the Stop button, and says \"Hello, Martin\"—shape the effect of the story?","options":["It resolves the mystery by explaining that she is Martin's new babysitter.","It relieves Martin's fear by showing the woman is friendly.","It ends on a chilling, unresolved note of psychological horror and entrapment.","It proves that Martin's father had arranged a surprise welcome for him."],"correct":2,"correctLetter":"C"},{"sourceNumber":53,"stem":"Why does seven-year-old Adjoa find it hard to speak her mind openly to the grown-ups in her village?","options":["She speaks a different dialect from her grandmother.","Adults either tell her not to repeat things or burst into uncontrollable laughter at her thoughts.","Maami forbids her from speaking until she finishes her chores.","She is too shy to talk to anyone outside her school classroom."],"correct":1,"correctLetter":"B"},{"sourceNumber":54,"stem":"Select the option that shows the correct relationship between Statement I and Statement II from The Girl Who Can: Statement I: Nana complains constantly that Adjoa's legs are too thin and too long. Statement II: In Nana's traditional view, a woman needs thick, sturdy legs with strong calves to support hips for bearing children.","options":["Statement I is true, and Statement II is false.","Statement II is the reason for Statement I.","Statement II contradicts Statement I.","Both Statement I and Statement II are false."],"correct":1,"correctLetter":"B"},{"sourceNumber":55,"stem":"How do Nana and Maami differ in their views on sending Adjoa to school?","options":["Nana insists on higher education, while Maami wants Adjoa to stay home and farm.","Both women agree that school is a waste of time for girls in Hasodzi.","Maami wants Adjoa educated so she is not trapped in ignorance, whereas Nana initially doubts the usefulness of school.","Nana wants Adjoa to attend school only to compete in athletic races."],"correct":2,"correctLetter":"C"},{"sourceNumber":56,"stem":"Which of the following clues does NOT show Nana's changing attitude toward Adjoa during the district sports week?","options":["Nana borrows an iron and presses Adjoa's school uniform herself.","Nana walks behind the schoolchildren to the games in her fine cloth.","Nana buys Adjoa an expensive pair of leather running shoes before the race.","Nana carries the gleaming athletic trophy home on her back like a prized baby."],"correct":2,"correctLetter":"C"},{"sourceNumber":57,"stem":"When Nana carries the gleaming cup on her back and murmurs that \"thin legs can also be useful\", her action symbolizes __________.","options":["her regret that Adjoa did not win a larger cash prize","her quiet pride and willingness to rethink rigid beliefs about womanhood","her wish to sell the trophy in the village market","her anger toward Adjoa's mother for arguing with her earlier"],"correct":1,"correctLetter":"B"},{"sourceNumber":58,"stem":"Which real-world theme is most central to Ama Ata Aidoo's The Girl Who Can?","options":["The superiority of village life over urban schooling","The importance of questioning narrow gender stereotypes that limit a girl's potential","The financial hardship of organizing district sports competitions","The conflict between traditional farming and factory work"],"correct":1,"correctLetter":"B"},{"sourceNumber":59,"stem":"Why does Leonard Mead switch from hard-heeled shoes to sneakers for his evening walks?","options":["His doctors advised him to run five miles every night.","Hard heels made noise that set dogs barking and made startled people turn on their lights.","Leather shoes were banned by the city government in A.D. 2053.","Sneakers helped him climb over high garden fences."],"correct":1,"correctLetter":"B"},{"sourceNumber":60,"stem":"Bradbury compares the darkened houses along Mead's route to \"tombs\" and the city streets to a \"graveyard\" in order to convey __________.","options":["that a deadly plague has wiped out most of the neighbourhood","the eerie, lifeless conformity of citizens absorbed by glowing television screens","Mead's fear of walking past historic cemeteries at midnight","the beauty of quiet architecture in a peaceful future city"],"correct":1,"correctLetter":"B"},{"sourceNumber":61,"stem":"Why does the robotic police car classify Leonard Mead's occupation as \"No profession\" when he says he is a writer?","options":["Mead refuses to show his government press identity card.","Magazines and books no longer sell in a society where everyone only watches television.","The police computer cannot understand the accent of his voice.","Only automated machines are legally permitted to publish stories."],"correct":1,"correctLetter":"B"},{"sourceNumber":62,"stem":"Which of the following statements is NOT true about the city in Ray Bradbury's The Pedestrian?","options":["Sidewalks are cracked and overgrown with grass and flowers because nobody walks.","Rising street crime forces dozens of armed officers to patrol every block.","A single unmanned police car patrols a population of three million people.","Residents sit silently indoors every evening watching viewing screens."],"correct":1,"correctLetter":"B"},{"sourceNumber":63,"stem":"As the police car drives Mead away toward the Psychiatric Center, Bradbury notes that every window in Mead's house is brightly lit. What contrast does this detail highlight?","options":["Mead's carelessness in wasting electricity compared to frugal neighbours","Warmth, life, and individuality standing out against a dark, conformist world","The police car's searchlights damaging Mead's property","Mead's secret plan to host a large midnight party"],"correct":1,"correctLetter":"B"},{"sourceNumber":64,"stem":"Select the option that shows the correct relationship between Statement I and Statement II from The Pedestrian: Statement I: Leonard Mead walks alone at night purely to breathe fresh air and look around. Statement II: In a hyper-conformist technological society, harmless curiosity and independence are treated as dangerous deviance.","options":["Both Statement I and Statement II are true, and Statement II explains why Statement I leads to Mead's arrest.","Statement I is false, and Statement II is true.","Statement I is true, and Statement II is false.","Both Statement I and Statement II are false."],"correct":0,"correctLetter":"A"},{"sourceNumber":65,"stem":"At the beginning of The Last Lesson, why is Franz strongly tempted to skip school and spend the day outdoors?","options":["He wants to help his parents harvest crops before winter.","He dreads being questioned on participles and is drawn by the warm day, birds, and Prussian soldiers drilling.","M. Hamel had sent a note cancelling morning classes.","He plans to travel to Berlin with the blacksmith Wachter."],"correct":1,"correctLetter":"B"},{"sourceNumber":66,"stem":"Which of the following sights inside the schoolroom surprise Franz upon his late arrival? (1) A solemn, Sunday-morning stillness instead of the usual noise (2) Village elders sitting quietly on the empty back benches (3) M. Hamel wearing his ceremonial green coat and embroidered black silk cap","options":["1 and 2","2 and 3","1 and 3","1, 2 and 3"],"correct":3,"correctLetter":"D"},{"sourceNumber":67,"stem":"Why do old Hauser, the former mayor, and the former postmaster sit in the classroom during the last lesson?","options":["To inspect M. Hamel's teaching methods on behalf of Prussian officials","To pay respect to M. Hamel's forty years of faithful service and mourn their own neglected schooling","To protest against the high cost of French textbooks","To learn how to pronounce German military commands"],"correct":1,"correctLetter":"B"},{"sourceNumber":68,"stem":"Whom does M. Hamel blame for the students' inability to read and write French properly?","options":["Only Franz, for arriving late and playing hooky","Only the Prussian soldiers stationed in Alsace","Parents, himself, and the students—for putting off learning till tomorrow","The town hall officials who posted notices on the bulletin board"],"correct":2,"correctLetter":"C"},{"sourceNumber":69,"stem":"M. Hamel tells the class that \"when a people are enslaved, as long as they hold fast to their language it is as if they had the key to their prison.\" What does he mean?","options":["Speaking French fluently will unlock physical jail doors during war.","Preserving one's mother tongue keeps cultural identity, unity, and the spirit of freedom alive.","Foreign conquerors always admire citizens who speak two languages.","Written grammar rules are more important than fighting on the battlefield."],"correct":1,"correctLetter":"B"},{"sourceNumber":70,"stem":"Choose the option that lists the sequence of events from The Last Lesson in the correct order: (1) Overwhelmed with emotion as the church clock strikes twelve, M. Hamel writes \"Vive La France!\" on the board. (2) Franz hurries past a crowd reading bad news at the bulletin board. (3) M. Hamel gently announces that an order from Berlin has banned the teaching of French. (4) Franz enters the silent classroom expecting a scolding, but M. Hamel speaks kindly to him.","options":["2, 4, 3, 1","4, 2, 3, 1","2, 3, 4, 1","3, 2, 4, 1"],"correct":0,"correctLetter":"A"},{"sourceNumber":71,"stem":"In the opening stanza of Haunted Houses, how does Longfellow redefine the traditional idea of a haunted house?","options":["Only abandoned mansions from ancient wars contain ghosts.","Every house where people have lived and died holds the gentle, harmless presences of the past.","Haunted houses are dangerous places that the living must avoid at night.","Spirits appear only to strangers who visit a house for the first time."],"correct":1,"correctLetter":"B"},{"sourceNumber":72,"stem":"What does the poet mean by the line, \"There are more guests at table than the hosts invited\"?","options":["Unruly neighbours often arrive without notice for dinner.","The living unconsciously share their homes with the quiet, invisible spirits of former occupants.","The dining hall is too small for the growing family.","Servants frequently invite extra guests into the illuminated hall."],"correct":1,"correctLetter":"B"},{"sourceNumber":73,"stem":"In the line \"And hold in mortmain still their old estates\", what does Longfellow suggest about the dead?","options":["They leave behind strict legal wills requiring families to sell their land.","They retain an unbreakable, lasting spiritual claim over the homes they once loved.","They return to rebuild ruined houses with their own hands.","They regret giving away their property to strangers."],"correct":1,"correctLetter":"B"},{"sourceNumber":74,"stem":"Which of the following options contains the same figure of speech as the line from Haunted Houses: \"As silent as the pictures on the wall\"?","options":["\"The moon throws o'er the sea a floating bridge of light\"","\"From graves forgotten stretch their dusty hands\"","\"Her voice flowed as gently as a quiet stream\"","\"Our little lives are kept in equipoise\""],"correct":2,"correctLetter":"C"},{"sourceNumber":75,"stem":"According to Longfellow, what keeps \"our little lives\" in \"equipoise\" (balance)?","options":["Wealth inherited from earlier generations","The constant pull between earthly desires and higher spiritual aspirations","Listening carefully to advice from strangers at the fireside","Avoiding emotional attachment to old houses and lands"],"correct":1,"correctLetter":"B"},{"sourceNumber":76,"stem":"In the final two stanzas, what does the \"bridge of light\" descending from the spirit world represent?","options":["A literal staircase built out of silver planks","The illuminating link of thought and memory connecting the physical world to the spiritual realm","Sunlight breaking through heavy morning fog over the sea","The barrier that prevents spirits from ever visiting human homes"],"correct":1,"correctLetter":"B"},{"sourceNumber":77,"stem":"Why does King Francis remark, \"We're better here than there\", while watching the lions in The Glove and the Lions?","options":["He dislikes the royal sport and wants to end the show early.","He appreciates the terrifying ferocity of the lions from the safety of the elevated court benches.","He notices that the noble ladies are growing bored with the spectacle.","He is warning Count de Lorge not to sit too close to the pit wall."],"correct":1,"correctLetter":"B"},{"sourceNumber":78,"stem":"Which of the following words best describe the lions' pit in Leigh Hunt's poem through its vivid visual and sound imagery? (1) ferocious (2) thunderous (3) peaceful","options":["1 and 2","2 and 3","1 and 3","1, 2 and 3"],"correct":0,"correctLetter":"A"},{"sourceNumber":79,"stem":"What truly motivates the \"beauteous lively dame\" to drop her glove into the lions' pit?","options":["She drops it accidentally while leaning forward to cheer.","She wants to test whether King Francis is braver than his nobles.","Driven by vanity, she wants to win public glory by making her suitor risk his life for her.","She hopes the lions will tear the glove apart so Count de Lorge can buy her a finer one."],"correct":2,"correctLetter":"C"},{"sourceNumber":80,"stem":"Select the option that shows the correct relationship between Statement I and Statement II in The Glove and the Lions: Statement I: Count de Lorge leaps into the pit and swiftly recovers the lady's glove. Statement II: Upon climbing back out, he lovingly places the glove in her hands to win her praise.","options":["Both Statement I and Statement II are true.","Both Statement I and Statement II are false.","Statement I is false, and Statement II is true.","Statement I is true, and Statement II is false."],"correct":3,"correctLetter":"D"},{"sourceNumber":81,"stem":"Why does King Francis approve of Count de Lorge flinging the glove in the lady's face?","options":["The King secretly wanted to marry the lady himself.","He recognizes that true love never demands reckless proof to satisfy selfish vanity.","He feels the lady disrespected the royal sport by interrupting the fight.","He believes gloves should never be dropped in front of foreign guests."],"correct":1,"correctLetter":"B"},{"sourceNumber":82,"stem":"What is the central moral contrast explored in Leigh Hunt's ballad The Glove and the Lions?","options":["Royal authority versus rebellious commoners","Genuine self-respect and love versus hollow vanity and pride","Courage in war versus cowardice in court","Wild nature versus tame domestic pets"],"correct":1,"correctLetter":"B"},{"sourceNumber":83,"stem":"In Maya Angelou's poem, what do the \"great trees\" symbolize?","options":["Ancient forests destroyed by careless logging","Monumental, inspiring human beings whose wisdom and presence shelter others","Powerful empires that collapse after losing major wars","Tall buildings that block sunlight from smaller homes"],"correct":1,"correctLetter":"B"},{"sourceNumber":84,"stem":"How does the natural world react immediately when great trees fall in the opening stanzas? (1) Rocks on distant hills shudder. (2) Lions hunker down in tall grasses. (3) Elephants lumber after safety.","options":["1 and 2","2 and 3","1 and 3","1, 2 and 3"],"correct":3,"correctLetter":"D"},{"sourceNumber":85,"stem":"What emotional state does Angelou convey through the lines, \"the air around us becomes / light, rare, sterile. / We breathe, briefly\"?","options":["Relief at escaping a crowded room","The suffocating numbness and disorientation of acute grief","Joyful awe at climbing a high mountain","Calm meditation in a quiet forest"],"correct":1,"correctLetter":"B"},{"sourceNumber":86,"stem":"According to the poem, what painful regrets does \"hurtful clarity\" sharpen in our minds when great souls die?","options":["Unpaid debts and lost property deeds","Kind words left unsaid and promised walks never taken","Harsh arguments fought over political beliefs","Childhood mistakes made in school"],"correct":1,"correctLetter":"B"},{"sourceNumber":87,"stem":"Which of the following reactions does Angelou NOT associate with the loss of a great soul?","options":["Our dependent souls shrinking and feeling wizened","Our minds sinking into the unutterable ignorance of dark, cold caves","Immediate, effortless joy that erases every trace of sorrow","Small creatures recoiling into silence beyond fear"],"correct":2,"correctLetter":"C"},{"sourceNumber":88,"stem":"How does the closing stanza transform the mood of When Great Trees Fall?","options":["It declares that survivors can never recover from deep sorrow.","It warns that nature will remain permanently shattered.","It affirms that peace blooms slowly over time and the lost soul's legacy inspires us to \"be and be better.\"","It urges readers to forget the past as quickly as possible."],"correct":2,"correctLetter":"C"},{"sourceNumber":89,"stem":"When the speaker first notices a speck moving across his sheet of paper in A Considerable Speck, what does he initially assume it to be?","options":["A drop of wet ink from his fountain pen","A random speck of dust blown across the page by his breath","A tiny tear in the white paper","An ant searching for crumbs on his desk"],"correct":1,"correctLetter":"B"},{"sourceNumber":90,"stem":"What convinces the poet that the speck is not mindless matter, but a living creature with \"inclinations it could call its own\"?","options":["It makes a loud buzzing noise near his ear.","It pauses at his pen, recoils in loathing from wet ink, and runs, falters, and cowers in terror.","It changes colour from black to bright red under the lamp.","It climbs onto his thumb and bites his skin."],"correct":1,"correctLetter":"B"},{"sourceNumber":91,"stem":"When Frost remarks that he has none of the \"tenderer-than-thou / Collectivistic regimenting love\" sweeping the modern world, his tone is __________.","options":["deeply admiring and supportive","sharply satirical toward forced, superficial ideological sympathy","fearful of losing his job as a writer","nostalgic for strict political rules"],"correct":1,"correctLetter":"B"},{"sourceNumber":92,"stem":"Why does the poet decide to let the mite live and rest on his paper?","options":["He is too tired to lift his pen again.","He respects any display of genuine mind and intelligent awareness, no matter how tiny.","He follows a strict rule never to crush insects indoors.","He wants to keep the mite as a pet inside his desk drawer."],"correct":1,"correctLetter":"B"},{"sourceNumber":93,"stem":"Select the option that shows the correct relationship between Statement I and Statement II regarding the poem's title, A Considerable Speck: Statement I: Physically, the mite is microscopic and practically invisible on anything other than white paper. Statement II: To the poet, the mite becomes \"considerable\" because it displays conscious thought, fear, and will.","options":["Statement I is false, and Statement II is true.","Statement I is true, and Statement II is false.","Both Statement I and Statement II are false.","Both Statement I and Statement II are true, highlighting the irony of the title."],"correct":3,"correctLetter":"D"},{"sourceNumber":94,"stem":"What subtle second meaning lies in the poet's closing lines: \"No one can know how glad I am to find / On any sheet the least display of mind\"?","options":["He wishes all sheets of paper were larger for drawing insects.","Besides praising the mite's wit, he wryly mocks how rare genuine thought is on written pages.","He regrets wasting an evening watching a bug instead of writing.","He plans to publish a biology textbook about mites."],"correct":1,"correctLetter":"B"},{"sourceNumber":95,"stem":"When Sukumar Ray writes that Bhisma Lochan Sharma's summer singing reaches \"from Delhi down to Burma\", what literary device does he rely on to establish the comic mood?","options":["Understatement","Hyperbole","Simile","Oxymoron"],"correct":1,"correctLetter":"B"},{"sourceNumber":96,"stem":"How do ordinary people respond when Bhisma Lochan Sharma refuses to stop singing despite their pleas?","options":["They gather in crowds to clap and learn his melodies.","They become dazed, trample one another in panic, grow pale and sickly, and beg him to stop.","They write letters praising him to newspapers in Delhi.","They close their shutters calmly and fall fast asleep."],"correct":1,"correctLetter":"B"},{"sourceNumber":97,"stem":"Which of the following reactions from animals or nature is NOT described in The Power of Music?","options":["Fishes dive deep into the lake in frantic search of silence.","Feathered birds turn upside down in mid-air while flying.","Bullock-carts overturn and horses line the roadside.","Lions gather peacefully around Bhisma to roar in harmony with his tune."],"correct":3,"correctLetter":"D"},{"sourceNumber":98,"stem":"Why does Sukumar Ray call the billy goat \"a most sagacious fellow\"?","options":["The goat sits quietly and listens to every stanza of Bhisma's song.","The goat wisely takes decisive action—charging and silencing Bhisma when human pleading failed.","The goat teaches Bhisma how to sing in softer musical notes.","The goat leads the panicked bullock-carts safely out of town."],"correct":1,"correctLetter":"B"},{"sourceNumber":99,"stem":"What makes the poem's title, The Power of Music, an effective paradox when paired with its closing phrase, \"the golden gift of silence\"?","options":["Bhisma's singing is so hilariously dreadful that its real \"power\" lies in causing chaos and making silence feel priceless.","Bhisma's music cures sick villagers and heals broken mansions.","Only animals appreciate music, while humans always prefer silence.","The poet argues that musical instruments are louder than human voices."],"correct":0,"correctLetter":"A"},{"sourceNumber":100,"stem":"Which of the following options contains the same figure of speech as the line from The Power of Music: \"The welkin weeps to hear his screech\"?","options":["\"As silent as the pictures on the wall\"","\"He sings as though he's staked his life\"","\"The angry storm lashed out at the trembling village\"","\"His voice echoes across the town\""],"correct":2,"correctLetter":"C"}];
+const TOTAL = 100;
+const DURATION_SECONDS = 40 * 60;
+let candidate = null;
+let attemptQuestions = [];
+let startedAt = 0;
+let deadline = 0;
+let timerHandle = null;
+let submitted = false;
+
+const $ = (id) => document.getElementById(id);
+const shuffle = (items) => {
+  const a = items.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+const escapeHtml = (value) => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+
+function gradeFor(score) {
+  if (score >= 91) return {grade:'A1', description:'Outstanding'};
+  if (score >= 81) return {grade:'A2', description:'Excellent'};
+  if (score >= 71) return {grade:'B1', description:'Very Good'};
+  if (score >= 61) return {grade:'B2', description:'Good'};
+  if (score >= 51) return {grade:'C1', description:'Satisfactory'};
+  if (score >= 41) return {grade:'C2', description:'Developing'};
+  if (score >= 33) return {grade:'D', description:'Basic'};
+  return {grade:'E', description:'Needs Intensive Support'};
+}
+
+function beginAssessment(event) {
+  event.preventDefault();
+  const form = $('candidate-form');
+  if (!form.reportValidity()) return;
+  candidate = {
+    name: $('student-name').value.trim(),
+    roll: $('roll-number').value.trim(),
+    className: 'Class X',
+    section: $('section').value.trim(),
+    school: $('school').value.trim(),
+    email: $('email').value.trim()
+  };
+  if (!candidate.name || !candidate.roll || !candidate.section || !candidate.school) return;
+
+  attemptQuestions = shuffle(QUESTIONS);
+  startedAt = Date.now();
+  deadline = startedAt + DURATION_SECONDS * 1000;
+  $('candidate-short').textContent = `${candidate.name} · Roll ${candidate.roll} · Class X`;
+  $('setup-screen').hidden = true;
+  $('exam-screen').hidden = false;
+  renderQuestions();
+  updateProgress();
+  updateTimer();
+  timerHandle = window.setInterval(updateTimer, 250);
+  window.scrollTo({top:0,behavior:'instant'});
+}
+
+function renderQuestions() {
+  const root = $('question-list');
+  root.innerHTML = '';
+  attemptQuestions.forEach((q, index) => {
+    const article = document.createElement('article');
+    article.className = 'question-card';
+    article.id = `question-card-${q.sourceNumber}`;
+    const top = document.createElement('div');
+    top.className = 'q-top';
+    const number = document.createElement('div');
+    number.className = 'q-num';
+    number.textContent = String(index + 1);
+    number.setAttribute('aria-label', `Question ${index + 1}`);
+    const stem = document.createElement('p');
+    stem.className = 'q-stem';
+    stem.textContent = q.stem;
+    top.append(number, stem);
+    const options = document.createElement('div');
+    options.className = 'options';
+    q.options.forEach((optionText, optionIndex) => {
+      const label = document.createElement('label');
+      label.className = 'option';
+      const input = document.createElement('input');
+      input.type = 'radio';
+      input.name = `answer-${q.sourceNumber}`;
+      input.value = String(optionIndex);
+      input.setAttribute('aria-label', `Question ${index + 1}, option ${'ABCD'[optionIndex]}`);
+      input.addEventListener('change', () => {
+        options.querySelectorAll('.option').forEach(el => el.classList.remove('selected'));
+        label.classList.add('selected');
+        updateProgress();
+      });
+      const letter = document.createElement('span');
+      letter.className = 'opt-letter';
+      letter.textContent = `${'ABCD'[optionIndex]}.`;
+      const text = document.createElement('span');
+      text.textContent = optionText;
+      label.append(input, letter, text);
+      options.append(label);
+    });
+    article.append(top, options);
+    root.append(article);
+  });
+}
+
+function updateProgress() {
+  const answered = attemptQuestions.reduce((count, q) => count + (document.querySelector(`input[name="answer-${q.sourceNumber}"]:checked`) ? 1 : 0), 0);
+  $('progress-label').textContent = `${answered} / ${TOTAL} answered`;
+  $('progress-fill').style.width = `${answered}%`;
+}
+
+function updateTimer() {
+  if (submitted) return;
+  const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+  const minutes = Math.floor(remaining / 60);
+  const seconds = remaining % 60;
+  $('timer').textContent = `${String(minutes).padStart(2,'0')}:${String(seconds).padStart(2,'0')}`;
+  $('timer').classList.toggle('urgent', remaining <= 5 * 60);
+  if (remaining <= 0) submitAssessment(true);
+}
+
+function chosenIndex(q) {
+  const selected = document.querySelector(`input[name="answer-${q.sourceNumber}"]:checked`);
+  return selected ? Number(selected.value) : null;
+}
+
+function submitAssessment(autoSubmitted = false) {
+  if (submitted) return;
+  const missing = attemptQuestions.filter(q => chosenIndex(q) === null);
+  if (!autoSubmitted && missing.length) {
+    $('validation-message').textContent = `Please answer all compulsory questions. ${missing.length} question(s) remain unanswered.`;
+    const first = missing[0];
+    const el = $(`question-card-${first.sourceNumber}`);
+    if (el) el.scrollIntoView({behavior:'smooth',block:'center'});
+    return;
+  }
+  submitted = true;
+  if (timerHandle) window.clearInterval(timerHandle);
+  const elapsed = Math.min(DURATION_SECONDS, Math.max(0, Math.floor((Date.now() - startedAt) / 1000)));
+  const result = attemptQuestions.map((q, index) => ({
+    q, displayNumber:index+1, selected:chosenIndex(q), correct:q.correct,
+    isCorrect:chosenIndex(q) === q.correct
+  }));
+  const correctCount = result.filter(x => x.isCorrect).length;
+  const unansweredCount = result.filter(x => x.selected === null).length;
+  const incorrectCount = TOTAL - correctCount - unansweredCount;
+  const pct = (correctCount / TOTAL) * 100;
+  const grade = gradeFor(correctCount);
+  renderResult({result, correctCount, incorrectCount, unansweredCount, pct, grade, elapsed, autoSubmitted});
+  $('exam-screen').hidden = true;
+  $('result-screen').hidden = false;
+  window.scrollTo({top:0,behavior:'instant'});
+}
+
+function formatDuration(seconds) {
+  const m = Math.floor(seconds / 60), s = seconds % 60;
+  return `${m} min ${String(s).padStart(2,'0')} sec`;
+}
+
+function renderResult(data) {
+  $('result-title').textContent = data.grade.grade === 'E' ? 'Assessment Report' : 'Assessment Report';
+  $('result-subtitle').textContent = data.autoSubmitted ? 'The time limit was reached and the paper was submitted automatically.' : 'Your paper has been submitted and evaluated.';
+  $('score-number').textContent = `${data.correctCount}/100`;
+  $('grade-label').textContent = `Grade ${data.grade.grade} · ${data.grade.description}`;
+  $('percentage').textContent = `${data.pct.toFixed(0)}%`;
+  $('correct-count').textContent = data.correctCount;
+  $('incorrect-count').textContent = data.incorrectCount;
+  $('unanswered-count').textContent = data.unansweredCount;
+  $('candidate-summary').innerHTML = `
+    <div><span>Candidate: </span><strong>${escapeHtml(candidate.name)}</strong></div>
+    <div><span>Roll No.: </span><strong>${escapeHtml(candidate.roll)}</strong></div>
+    <div><span>Class / Section: </span><strong>Class X / ${escapeHtml(candidate.section)}</strong></div>
+    <div><span>Institution: </span><strong>${escapeHtml(candidate.school)}</strong></div>
+    <div><span>Time used: </span><strong>${formatDuration(data.elapsed)}</strong></div>
+    ${candidate.email ? `<div><span>Email: </span><strong>${escapeHtml(candidate.email)}</strong></div>` : ''}
+  `;
+  $('grade-note').innerHTML = `<strong>NexEnglish Academy grade scale:</strong> A1 (91–100) Outstanding · A2 (81–90) Excellent · B1 (71–80) Very Good · B2 (61–70) Good · C1 (51–60) Satisfactory · C2 (41–50) Developing · D (33–40) Basic · E (below 33) Needs Intensive Support. &nbsp; <strong>Scoring:</strong> 1 mark per correct answer; no negative marking.`;
+
+  const root = $('review-list');
+  root.innerHTML = '';
+  data.result.forEach(item => {
+    const {q, displayNumber, selected, correct, isCorrect} = item;
+    const unanswered = selected === null;
+    const article = document.createElement('article');
+    article.className = `question-card review-card ${unanswered ? 'is-unanswered' : isCorrect ? 'is-correct' : 'is-wrong'}`;
+    const status = document.createElement('div');
+    status.className = `review-status ${unanswered ? 'unanswered' : isCorrect ? 'correct' : 'wrong'}`;
+    status.textContent = unanswered ? 'Unanswered · 0/1' : isCorrect ? 'Correct · 1/1' : 'Incorrect · 0/1';
+    const top = document.createElement('div');
+    top.className = 'q-top';
+    const number = document.createElement('div');
+    number.className = 'q-num';
+    number.textContent = String(displayNumber);
+    const stem = document.createElement('p');
+    stem.className = 'q-stem';
+    stem.textContent = q.stem;
+    top.append(number, stem);
+    const options = document.createElement('div');
+    options.className = 'options';
+    q.options.forEach((optionText, optionIndex) => {
+      const label = document.createElement('div');
+      label.className = 'option';
+      if (optionIndex === correct) label.classList.add('correct-answer');
+      if (optionIndex === selected) label.classList.add('selected');
+      if (optionIndex === selected && selected !== correct) label.classList.add('wrong-selected');
+      const letter = document.createElement('span');
+      letter.className = 'opt-letter';
+      letter.textContent = `${'ABCD'[optionIndex]}.`;
+      const text = document.createElement('span');
+      text.textContent = optionText;
+      label.append(letter, text);
+      options.append(label);
+    });
+    const feedback = document.createElement('div');
+    feedback.className = `answer-feedback ${unanswered ? 'neutral' : isCorrect ? 'good' : 'bad'}`;
+    const yourAnswer = document.createElement('div');
+    yourAnswer.innerHTML = `<strong>Your answer:</strong> ${selected === null ? 'Not answered' : `${'ABCD'[selected]}. ${escapeHtml(q.options[selected])}`}`;
+    const correctAnswer = document.createElement('div');
+    correctAnswer.innerHTML = `<strong>Correct answer:</strong> ${'ABCD'[correct]}. ${escapeHtml(q.options[correct])}`;
+    feedback.append(yourAnswer, correctAnswer);
+    article.append(status, top, options, feedback);
+    root.append(article);
+  });
+}
+
+$('candidate-form').addEventListener('submit', beginAssessment);
+$('submit-button').addEventListener('click', () => submitAssessment(false));
+window.addEventListener('beforeunload', (event) => {
+  if (!submitted && !$('exam-screen').hidden) {
+    event.preventDefault();
+    event.returnValue = '';
+  }
+});
+</script>
+</body>
+</html>
